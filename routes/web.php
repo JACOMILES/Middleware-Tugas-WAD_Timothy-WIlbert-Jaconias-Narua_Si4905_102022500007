@@ -48,3 +48,7 @@ Route::get('/tes-koneksi', function () {
         return 'DB gagal connect: ' . $e->getMessage();
     }
 });
+// Endpoint API untuk praktikum deployment
+Route::get ('/api/bunnies', function () {
+    return \App\Models\Area::all();
+});
